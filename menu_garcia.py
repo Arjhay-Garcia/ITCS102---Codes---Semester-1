@@ -1,3 +1,28 @@
+# ------------------------------------------- STARTING SEQUENCE ---------------------------------------------------- #
+def startprogram():
+    name = input("Good day! What's your name?\t")
+
+    print("Hello!", name)
+
+    start = input(
+        "\nThis is a text-based program made for teaching Python Fundamentals.\n"
+        "Do you wish to run this program? "
+        ).lower().strip()
+    
+    while True:
+        if start == "yes":
+            print("\n\n•————————————————————————————————————————————————•\n\n")
+            print("Menu_Garcia is now running.\n")
+            break
+        elif start == "no":
+            print("Thank you.")
+            exit()
+        else:
+            print("Invalid Input, Please Try again.")
+
+
+
+
 # ------------------------------------------- SHORTCUTS ---------------------------------------------------- #
 def show_menu(menu):
     print(menu, end="")
